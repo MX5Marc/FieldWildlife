@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+
+<i3D name="pheasant" version="1.6" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://i3d.giants.ch/schema/i3d-1.6.xsd">
+  <Asset>
+    <Export program="i3dConverter" version="1.0"/>
+  </Asset>
+
+  <Files>
+    <File fileId="1" filename="farmlandBirds_diffuse.png"/>
+  </Files>
+
+
+  <Materials>
+    <Material name="plumage_mat" materialId="1" specularColor="0.0901961 1 0.101961">
+      <Texture fileId="1"/>
+    </Material>
+  </Materials>
+
+
+  <Shapes externalShapesFile="pheasant.i3d.shapes">
+  </Shapes>
+
+  <Scene>
+    <TransformGroup name="pheasant" nodeId="17">
+      <Shape name="body" shapeId="1" clipDistance="320" nodeId="18" castsShadows="true" receiveShadows="true" materialIds="1">
+        <Shape name="neck" translation="0 0.01245 0.0858" shapeId="2" clipDistance="320" nodeId="19" castsShadows="true" receiveShadows="true" materialIds="1">
+          <Shape name="head" translation="0 0.13855 0.0562" shapeId="3" clipDistance="320" nodeId="20" castsShadows="true" receiveShadows="true" materialIds="1"/>
+        </Shape>
+        <Shape name="tail" translation="0 0.01079 -0.125112" shapeId="4" clipDistance="320" nodeId="21" castsShadows="true" receiveShadows="true" materialIds="1"/>
+        <Shape name="foldL" translation="-0.05439 0.03735 0.0468" shapeId="5" clipDistance="320" nodeId="22" castsShadows="true" receiveShadows="true" materialIds="1"/>
+        <Shape name="armL" translation="-0.04588 0.03237 0.03588" shapeId="6" clipDistance="320" nodeId="23" castsShadows="true" receiveShadows="true" materialIds="1">
+          <Shape name="hand" translation="-0.15092 0.01494 0.015288" shapeId="7" clipDistance="320" nodeId="24" castsShadows="true" receiveShadows="true" materialIds="1"/>
+        </Shape>
+        <Shape name="legL" translation="-0.032856 -0.04233 0" shapeId="8" clipDistance="320" nodeId="25" castsShadows="true" receiveShadows="true" materialIds="1">
+          <Shape name="foot" translation="0 -0.11652 0" shapeId="9" clipDistance="320" nodeId="26" castsShadows="true" receiveShadows="true" materialIds="1"/>
+        </Shape>
+        <Shape name="foldR" translation="0.05439 0.03735 0.0468" shapeId="10" clipDistance="320" nodeId="27" castsShadows="true" receiveShadows="true" materialIds="1"/>
+        <Shape name="armR" translation="0.04588 0.03237 0.03588" shapeId="11" clipDistance="320" nodeId="28" castsShadows="true" receiveShadows="true" materialIds="1">
+          <Shape name="hand" translation="0.15092 0.01494 0.015288" shapeId="12" clipDistance="320" nodeId="29" castsShadows="true" receiveShadows="true" materialIds="1"/>
+        </Shape>
+        <Shape name="legR" translation="0.032856 -0.04233 0" shapeId="13" clipDistance="320" nodeId="30" castsShadows="true" receiveShadows="true" materialIds="1">
+          <Shape name="foot" translation="0 -0.11652 0" shapeId="14" clipDistance="320" nodeId="31" castsShadows="true" receiveShadows="true" materialIds="1"/>
+        </Shape>
+      </Shape>
+    </TransformGroup>
+  </Scene>
+
+</i3D>

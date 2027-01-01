@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+
+<i3D name="meadowBrown" version="1.6" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://i3d.giants.ch/schema/i3d-1.6.xsd">
+  <Asset>
+    <Export program="i3dConverter" version="1.0"/>
+  </Asset>
+
+  <Files>
+    <File fileId="1" filename="insectWings_diffuse.png"/>
+  </Files>
+
+
+  <Materials>
+    <Material name="plumage_mat" materialId="1" specularColor="0.0901961 1 0.101961">
+      <Texture fileId="1"/>
+    </Material>
+  </Materials>
+
+
+  <Shapes externalShapesFile="meadowBrown.i3d.shapes">
+  </Shapes>
+
+  <Scene>
+    <TransformGroup name="meadowBrown" nodeId="6">
+      <Shape name="body" shapeId="1" clipDistance="320" nodeId="7" castsShadows="true" receiveShadows="true" materialIds="1">
+        <Shape name="wingL" translation="-0.00104 0.00038 0.00257" shapeId="2" clipDistance="320" nodeId="8" castsShadows="true" receiveShadows="true" materialIds="1"/>
+        <Shape name="wingR" translation="0.00104 0.00038 0.00257" shapeId="3" clipDistance="320" nodeId="9" castsShadows="true" receiveShadows="true" materialIds="1"/>
+      </Shape>
+    </TransformGroup>
+  </Scene>
+
+</i3D>

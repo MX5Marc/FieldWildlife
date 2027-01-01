@@ -1,0 +1,6 @@
+/build/
+/FS25/
+__pycache__/
+*.pyc
+Thumbs.db
+Desktop.ini
